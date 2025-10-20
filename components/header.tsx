@@ -4,6 +4,8 @@ import Link from "next/link"
 import { useState } from "react"
 import { Menu, X } from "lucide-react"
 
+import Image from "next/image"
+
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false)
 
@@ -20,13 +22,7 @@ export default function Header() {
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2 group">
-          <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-lg">
-            ✝
-          </div>
-          <div className="hidden sm:block">
-            <div className="text-sm font-bold text-primary">BEICM</div>
-            <div className="text-xs text-muted-foreground">Beth EL Ministry</div>
-          </div>
+          <Image src="/logo.png" alt="BEICM Logo" width={150} height={40} />
         </Link>
 
         {/* Desktop Navigation */}

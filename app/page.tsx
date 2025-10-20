@@ -9,11 +9,11 @@ export default function Home() {
       <Header />
       <main>
         {/* Hero Section */}
-        <section className="hero-gradient min-h-[600px] flex items-center justify-center text-center px-4 py-20 relative overflow-hidden">
-          <div className="absolute inset-0 opacity-10">
-            <div className="absolute top-10 right-10 w-40 h-40 bg-accent rounded-full blur-3xl"></div>
-            <div className="absolute bottom-10 left-10 w-40 h-40 bg-accent rounded-full blur-3xl"></div>
-          </div>
+        <section
+          className="min-h-[600px] flex items-center justify-center text-center px-4 py-20 relative overflow-hidden bg-cover bg-center"
+          style={{ backgroundImage: "url(/hero.jpeg)" }}
+        >
+          <div className="absolute inset-0 bg-black/60"></div>
           <div className="relative z-10 max-w-3xl mx-auto">
             <h1 className="text-5xl md:text-6xl font-bold text-white mb-6 leading-tight">
               Beth EL International Church Ministry
