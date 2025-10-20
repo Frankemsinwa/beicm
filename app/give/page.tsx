@@ -1,6 +1,6 @@
 import Header from "@/components/header"
 import Footer from "@/components/footer"
-import Link from "link"
+import Link from "next/link"
 import { Heart, Gift, TrendingUp } from "lucide-react"
 
 export default function Give() {
